@@ -1,0 +1,40 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Mi Ubicacion</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div class="icono">
+    <img src="assets/icon/ubicacion.png" alt="Icono de ubicacion">
+  </div>
+
+  <h2>Registro de ubicacion</h2>
+
+  <p>{{ mensaje }}</p>
+
+  <ion-card *ngIf="latitud !== null && longitud !== null">
+    <ion-card-header>
+      <ion-card-title>Coordenadas</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <p><b>Latitud:</b> {{ latitud }}</p>
+      <p><b>Longitud:</b> {{ longitud }}</p>
+      <p><b>Google Maps:</b></p>
+      <p class="link">{{ linkGoogleMaps }}</p>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-button expand="block" (click)="obtenerUbicacion()">
+    Obtener ubicacion
+  </ion-button>
+
+  <ion-button expand="block" color="success" (click)="guardarUbicacion()">
+    Guardar en Firebase y Supabase
+  </ion-button>
+
+  <ion-button expand="block" color="tertiary" (click)="abrirGoogleMaps()">
+    Abrir en Google Maps
+  </ion-button>
+</ion-content>

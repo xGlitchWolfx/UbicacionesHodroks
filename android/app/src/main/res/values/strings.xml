@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ubicaciones Hodroks</string>
+    <string name="title_activity_main">Ubicaciones Hodroks</string>
+    <string name="package_name">com.hodroks.ubicaciones</string>
+    <string name="custom_url_scheme">com.hodroks.ubicaciones</string>
+</resources>
